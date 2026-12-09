@@ -189,11 +189,16 @@ reasons. No uninterrupted availability, permanent free access, service level
 or processing capacity is promised.
 
 6.7. Additional rules for the Hosted Application may be described in a
-separate TERMS-OF-USE.md document. If such a document exists, it must be read
+separate [TERMS-OF-USE.md](TERMS-OF-USE.md) document. If such a document exists, it must be read
 together with this License for use of the Hosted Application. In case of
 conflict concerning operation of the Hosted Application, the specific Terms
-of Use govern that service, while this License continues to govern the
-Materials.
+of Use govern that service, while this License continues to govern the Materials.
+
+6.8. Additional rules for the Hosted Application may be described in a
+separate [PRIVACY.md](PRIVACY.md) document. If such a document exists, it must be read
+together with this License for use of the Hosted Application. In case of
+conflict concerning operation of the Hosted Application, the specific Privacy Policy govern that service, 
+while this License continues to govern the Materials.
 
 7. GENERATED OUTPUTS AND THIRD-PARTY MODEL TERMS
 
