@@ -1,21 +1,358 @@
-MIT License
+LF IA PROPRIETARY LICENSE
+ALL RIGHTS RESERVED
+Version 1.0 — 9 December 2026
 
-Copyright (c) 2026 LFernandes
+Copyright (c) 2026 Luckas Guylherme Souto da Cunha Fernandes
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Project: LF IA — Artificial Intelligence Engineering Lab
+Contact for permissions: luckas.fernandes14@gmail.com
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+IMPORTANT NOTICE
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+This repository is publicly visible for presentation, inspection and professional
+evaluation. Public availability does not mean that the LF IA materials are open
+source or that the public is authorized to reuse, modify, redistribute,
+commercialize or incorporate them into other products.
+
+This License governs only the original materials in this repository that are
+owned by the rights holder identified above (the "Owner"). Third-party software,
+libraries, models, datasets, documentation, images, fonts and other materials
+remain governed by their respective licenses and terms.
+
+1. DEFINITIONS
+
+1.1. "Project" means LF IA — Artificial Intelligence Engineering Lab.
+
+1.2. "Materials" means the original source code, code examples, scripts,
+documentation, text, diagrams, architecture descriptions, visual assets,
+configuration examples and other original works contained in this repository
+and owned by the Owner.
+
+1.3. "Hosted Application" means an online instance of LF IA, or any portion of
+its functionality, that the Owner expressly makes available for visitors to
+test through a user interface or an API.
+
+1.4. "Generated Output" means text, responses, images, structured data,
+predictions or other material returned by the Hosted Application or by a
+third-party model integrated with it.
+
+1.5. "Third-Party Materials" means any component, dependency, model, dataset,
+asset or other content that is not owned by the Owner.
+
+2. OWNERSHIP AND RESERVATION OF RIGHTS
+
+2.1. Except for rights that cannot legally be restricted and the limited
+permissions expressly described in this License, all rights, title and
+interests in the Materials remain reserved to the Owner or their respective
+third-party rightsholders.
+
+2.2. No ownership, assignment, transfer or implied license is granted to any
+user by the publication, display, download, inspection or availability of
+this repository.
+
+2.3. The LF IA name, logo, visual identity and other identifying elements are
+not licensed for use as a brand, endorsement, affiliation or source identifier.
+No trademark or branding permission is granted by this License.
+
+2.4. No patent license or other intellectual-property license is granted
+except where such a grant cannot legally be excluded.
+
+3. LIMITED PERMISSION TO VIEW AND EVALUATE THE PUBLIC REPOSITORY
+
+3.1. Subject to this License and the applicable terms of the hosting platform,
+visitors may access and view the public repository for personal inspection,
+academic interest, professional evaluation and consideration of the Project.
+
+3.2. This permission is limited to viewing and evaluating the Materials through
+the repository platform. It does not authorize the visitor to use the
+Materials as a software component, execute or deploy the Project, incorporate
+the Materials into another product, or exploit them outside the limited
+platform functionality and any rights that applicable law or the platform's
+terms expressly provide.
+
+3.3. GitHub and other hosting platforms may grant their users certain
+platform-specific permissions, including the ability to view or fork public
+repositories. This License does not purport to override rights granted by the
+platform's own terms. A platform-enabled view or fork does not, by itself,
+grant permission under this License to use, distribute, commercialize,
+publish, deploy, modify or create derivative works from the Materials outside
+the permissions expressly provided by the platform and applicable law.
+
+3.4. Any use not expressly permitted by this License is reserved and requires
+the Owner's prior written authorization, except to the extent such use is
+protected by a mandatory legal exception or limitation.
+
+4. PROHIBITED USES OF THE MATERIALS
+
+Unless the Owner has given prior, express and written authorization, and
+subject to mandatory rights and exceptions under applicable law, you may not:
+
+a) reproduce, copy, republish, distribute, transmit, sublicense or make the
+   Materials available outside the limited permissions described in Section 3;
+
+b) modify, adapt, translate, transform, merge, create derivative works from,
+   or otherwise alter the Materials;
+
+c) incorporate the Materials, in whole or in part, into another software
+   product, application, service, library, repository, dataset or commercial
+   offering;
+
+d) use the Materials to build, train, fine-tune, benchmark, evaluate or improve
+   another software product, machine-learning model, artificial-intelligence
+   model or dataset, except for limited inspection and evaluation of the
+   Project as permitted by Section 3 and subject to mandatory law;
+
+e) sell, rent, lease, license, sublicense, commercially exploit or otherwise
+   monetize the Materials or any unauthorized copy or derivative of them;
+
+f) present the Materials, the Project or any substantial portion of them as
+   your own work, or falsely claim authorship, ownership, sponsorship,
+   endorsement or affiliation;
+
+g) remove, obscure, alter or falsify copyright notices, authorship notices,
+   license notices or other proprietary notices;
+
+h) use the Materials to create or promote a competing product or service by
+   copying or misappropriating protected elements of the Project;
+
+i) redistribute credentials, private configuration, internal documentation,
+   non-public artifacts or other material that was accidentally exposed;
+
+j) use the LF IA name, logo or visual identity in a manner that suggests
+   authorization, endorsement or affiliation without the Owner's written
+   permission.
+
+5. NO GENERAL RIGHT TO RUN OR DEPLOY THE SOURCE CODE
+
+5.1. The public repository is intended to present and document the Project.
+It is not a grant of permission to obtain, reconstruct, run, host, deploy,
+commercialize or offer the proprietary implementation as a product or service.
+
+5.2. Any deployment, hosting, integration or production use of the Materials
+requires the Owner's prior written authorization, unless a mandatory legal
+right applies.
+
+5.3. This section does not restrict a visitor from using the Hosted Application
+as expressly permitted in Section 6. Access to the Hosted Application is
+separate from access to, or rights in, the source code and other Materials.
+
+6. LIMITED FREE USE OF THE HOSTED APPLICATION FOR TESTING
+
+6.1. When the Owner makes a public Hosted Application available, visitors are
+permitted to use the features that are expressly offered for public testing,
+without a usage fee during the period in which the Owner makes those features
+available free of charge.
+
+6.2. Depending on availability, configuration, usage limits and the terms of
+integrated providers, permitted testing may include:
+
+- submitting text and receiving text responses;
+- testing conversational interactions with AI models;
+- testing text generation, rewriting, summarization and classification;
+- testing natural-language-processing features;
+- testing document question-answering or RAG features with documents the
+  visitor is authorized to submit;
+- testing predictions or other machine-learning demonstrations;
+- generating or processing structured and synthetic data;
+- generating images or using multimodal features, when such features are
+  actually enabled and permitted by the relevant provider;
+- testing other AI features that the Owner expressly makes available.
+
+6.3. This permission is a limited, personal, non-exclusive, non-transferable
+and revocable permission to use the Hosted Application through its intended
+interfaces, subject to applicable usage limits, operational restrictions,
+privacy notices and separate Terms of Use.
+
+6.4. The permission to test the Hosted Application does not grant any right to
+access, copy, extract, reconstruct, modify, reverse engineer, download or
+redistribute the proprietary source code, backend implementation, internal
+prompts, private configuration, model orchestration, infrastructure or other
+non-public components.
+
+6.5. Visitors must not:
+- bypass authentication, quotas, rate limits or technical restrictions;
+- disrupt, overload, probe or interfere with the Hosted Application or its
+  infrastructure;
+- attempt unauthorized access to accounts, documents, models, data or systems;
+- use the service for unlawful, harmful, abusive or infringing purposes;
+- submit documents or data they do not have the right to use;
+- upload malware, exploit files or content intended to compromise systems;
+- use automated scraping or bulk extraction unless expressly authorized;
+- attempt to extract source code, secrets, private prompts or internal data;
+- use the service to violate third-party model-provider terms or applicable law.
+
+6.6. The Owner may impose reasonable limits, suspend sessions, disable features
+or discontinue the Hosted Application at any time, including for security,
+capacity, cost, maintenance, provider restrictions or abuse-prevention
+reasons. No uninterrupted availability, permanent free access, service level
+or processing capacity is promised.
+
+6.7. Additional rules for the Hosted Application may be described in a
+separate TERMS-OF-USE.md document. If such a document exists, it must be read
+together with this License for use of the Hosted Application. In case of
+conflict concerning operation of the Hosted Application, the specific Terms
+of Use govern that service, while this License continues to govern the
+Materials.
+
+7. GENERATED OUTPUTS AND THIRD-PARTY MODEL TERMS
+
+7.1. This License does not claim ownership of, or guarantee exclusive rights
+in, Generated Outputs.
+
+7.2. The visitor is responsible for reviewing and using Generated Outputs in
+accordance with applicable law, the separate Terms of Use, and the terms,
+licenses and policies of the model or provider that generated them.
+
+7.3. Generated Outputs may be inaccurate, incomplete, similar to other
+outputs, subject to third-party rights or unsuitable for a particular purpose.
+The Hosted Application must not be treated as a substitute for professional
+judgment in legal, medical, financial, safety-critical or other high-impact
+contexts.
+
+7.4. No ownership or redistribution rights in Third-Party Materials are
+granted by this License. Their respective licenses, acceptable-use policies
+and provider terms apply independently.
+
+8. THIRD-PARTY MATERIALS AND OPEN-SOURCE COMPONENTS
+
+8.1. This License does not replace, override or restrict the license of any
+Third-Party Materials included in, referenced by or used with the Project.
+
+8.2. Where a component is distributed under an open-source or other third-party
+license, that component remains subject to its own license. Required notices,
+attributions and source-disclosure obligations, if any, must be respected.
+
+8.3. The Owner does not claim ownership of third-party libraries, frameworks,
+models, datasets, fonts, images, APIs or other materials merely because they
+are used or referenced by the Project.
+
+8.4. A THIRD-PARTY-NOTICES.md file, when present, is provided to identify
+certain third-party components and their applicable terms. Its absence does
+not convert third-party material into property of the Owner.
+
+9. CONTRIBUTIONS
+
+9.1. Unless a separate written contribution agreement states otherwise, no
+contribution is accepted as a transfer of ownership to the Owner merely
+because it is submitted through an issue, pull request, discussion or other
+platform feature.
+
+9.2. Before submitting a contribution, the contributor must have the rights
+necessary to submit it and must identify any third-party material or special
+license conditions included in it.
+
+9.3. The Owner may decline, remove or request changes to any contribution.
+No contribution changes this License or grants additional rights unless the
+relevant parties expressly agree in writing.
+
+10. COPYRIGHT AND ATTRIBUTION
+
+10.1. Any permitted reference to the Project must not imply that the Owner
+endorses, sponsors or is affiliated with the user or their work.
+
+10.2. A citation, attribution or link to the public repository does not
+constitute permission to reproduce, modify, distribute or commercially
+exploit the Materials.
+
+10.3. Nothing in this License removes rights that authors or other
+rightsholders retain under applicable law.
+
+11. DISCLAIMER OF WARRANTIES
+
+11.1. To the maximum extent permitted by applicable law, the Materials and
+Hosted Application are provided "AS IS" and "AS AVAILABLE", without warranties
+or conditions of any kind, whether express, implied or statutory.
+
+11.2. To the maximum extent permitted by law, the Owner disclaims implied
+warranties of merchantability, fitness for a particular purpose,
+non-infringement, accuracy, availability, security and uninterrupted
+operation.
+
+11.3. The Owner does not warrant that the Materials or Hosted Application
+will be error-free, secure, continuously available, compatible with every
+environment or suitable for a particular purpose.
+
+11.4. Nothing in this License excludes a warranty, right or remedy that cannot
+lawfully be excluded or limited.
+
+12. LIMITATION OF LIABILITY
+
+12.1. To the maximum extent permitted by applicable law, the Owner shall not
+be liable for indirect, incidental, special, consequential, exemplary or
+punitive damages, loss of profits, loss of data, business interruption or
+losses arising from unauthorized use of the Materials or inability to use
+the Hosted Application.
+
+12.2. To the maximum extent permitted by law, the Owner's total liability
+arising from this License or the Hosted Application shall be limited to the
+extent legally permissible in the circumstances.
+
+12.3. Nothing in this section excludes or limits liability that cannot
+legally be excluded or limited under applicable law.
+
+13. TERMINATION
+
+13.1. The permissions granted under this License terminate automatically if
+you materially violate its terms, subject to any notice, cure period or
+other requirement imposed by applicable law.
+
+13.2. Upon termination, you must cease any use of the Materials that is not
+otherwise permitted by law or by a separate written authorization.
+
+13.3. Termination does not eliminate rights or obligations that accrued
+before termination, nor does it override rights granted independently by
+the hosting platform or mandatory rights under applicable law.
+
+13.4. The Owner may revoke access to the Hosted Application in accordance
+with Section 6 and any applicable Terms of Use.
+
+14. ENFORCEMENT AND PERMISSIONS
+
+14.1. Any permission not expressly granted in this License is reserved.
+
+14.2. Requests for commercial use, integration, redistribution, modification,
+licensing, deployment, partnership or any other use beyond the permissions
+described here must be submitted to:
+
+Rights holder: [NOME COMPLETO OU RAZÃO SOCIAL DO TITULAR DOS DIREITOS]
+Project: LF IA — Artificial Intelligence Engineering Lab
+Contact: [E-MAIL PARA SOLICITAÇÕES DE AUTORIZAÇÃO]
+
+14.3. A permission is valid only when expressly granted in writing by the
+Owner or an authorized representative. Silence, public visibility, issue
+discussion, a fork, a star, a download or an attribution does not constitute
+authorization.
+
+15. GOVERNING LAW AND INTERPRETATION
+
+15.1. This License shall be interpreted in accordance with the laws of the
+Federative Republic of Brazil, without prejudice to mandatory legal rules
+that may apply.
+
+15.2. Any dispute shall be submitted to the competent courts under the
+applicable procedural and consumer-protection rules. Nothing in this License
+waives a mandatory jurisdiction or right that cannot lawfully be waived.
+
+15.3. If any provision is held invalid or unenforceable, it shall be limited
+or severed to the minimum extent necessary, and the remaining provisions
+shall remain in effect to the extent permitted by law.
+
+15.4. Failure to enforce a provision on one occasion does not constitute a
+waiver of the right to enforce it later.
+
+15.5. This License is the complete statement of the permissions granted for
+the Materials, unless a separate written agreement signed or expressly
+accepted by the Owner provides otherwise.
+
+16. NO OPEN-SOURCE GRANT
+
+This is a proprietary license. It is not an open-source license and does not
+grant general rights to use, modify, distribute, sublicense or create
+derivative works from the Materials.
+
+The public availability of this repository is intended for presentation,
+inspection and evaluation of the LF IA project, subject to the platform's
+terms and the limited permissions expressly stated in this License.
+
+END OF LICENSE
